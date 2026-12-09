@@ -1,0 +1,6 @@
+{
+  "name": "Atelier 3D",
+  "description": "Gợi ý phối đồ thời trang thông minh theo ngân sách với mô hình ma-nơ-canh 3D xoay 360 độ, xem chi tiết giá, thương hiệu và món đồ thay thế.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
